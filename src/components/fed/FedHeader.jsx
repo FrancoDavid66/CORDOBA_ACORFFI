@@ -1,6 +1,6 @@
 // src/components/fed/FedHeader.jsx
 // Header de ACORFFI — fijo, transparente sobre el hero y sólido al scrollear.
-// Incluye toggle de tema (claro/oscuro). Colores por variables CSS (reaccionan al tema).
+// Incluye toggle de tema  (claro/oscuro). Colores por variables CSS (reaccionan al tema).
 // Mantiene la firma de props { cfg, base, navItems }.
 
 import React, { useEffect, useState } from "react";
