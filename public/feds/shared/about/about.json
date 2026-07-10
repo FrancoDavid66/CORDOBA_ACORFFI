@@ -1,0 +1,61 @@
+{
+  "title": "Nosotros",
+  "subtitle": "Quiénes somos, qué hacemos y cómo trabajamos en Córdoba.",
+  "hero": {
+    "badge": "Institucional",
+    "headline": "Asociación Cordobesa de Fisicoculturismo y Fitness",
+    "lead": "Promovemos el fisicoculturismo y el fitness federado en la provincia de Córdoba: torneos organizados, reglamentos claros y acompañamiento a atletas, jueces y gimnasios. Afiliada a FAMF e IFBB.",
+    "image": "/feds/shared/about/image1.jpg"
+  },
+  "summary": "ACORFFI coordina la actividad provincial: calendario de torneos, fiscalización, categorías y comunicación oficial.",
+  "blocks": [
+    {
+      "id": "mision",
+      "title": "Misión",
+      "body": "Organizar y potenciar el fisicoculturismo y el fitness de manera transparente, saludable y accesible, alineados a los reglamentos y calendarios oficiales."
+    },
+    {
+      "id": "vision",
+      "title": "Visión",
+      "body": "Ser una referencia en Córdoba por la organización, el desarrollo de atletas y una comunidad que crece torneo a torneo."
+    },
+    {
+      "id": "valores",
+      "title": "Valores",
+      "list": [
+        "Deportividad y respeto",
+        "Salud y entrenamiento responsable",
+        "Transparencia y orden",
+        "Formación de atletas y jueces",
+        "Trabajo junto a gimnasios y entrenadores"
+      ]
+    }
+  ],
+  "board": {
+    "title": "Comisión Directiva",
+    "note": "Editá roles y nombres desde este archivo.",
+    "members": [
+      { "role": "Presidencia", "name": "Nombre Apellido" },
+      { "role": "Vicepresidencia", "name": "Nombre Apellido" },
+      { "role": "Secretaría", "name": "Nombre Apellido" },
+      { "role": "Tesorería", "name": "Nombre Apellido" }
+    ]
+  },
+  "contact": {
+    "title": "Contacto",
+    "location": { "label": "Sede", "value": "Córdoba, Argentina" },
+    "channels": [
+      { "label": "Email", "value": "contacto@acorffi.com", "href": "mailto:contacto@acorffi.com" },
+      { "label": "WhatsApp", "value": "+54 9 351 000-0000", "href": "https://wa.me/5493510000000" },
+      { "label": "Instagram", "value": "@acorffi", "href": "https://instagram.com/" }
+    ]
+  },
+  "cta": {
+    "title": "¿Querés competir con nosotros?",
+    "body": "Mirá el calendario de torneos, revisá las modalidades y sus reglamentos, e inscribite cuando se abran las fechas.",
+    "actions": [
+      { "label": "Ver Calendario", "to": "calendario", "variant": "primary" },
+      { "label": "Ver Modalidades", "to": "modalidades", "variant": "secondary" }
+    ]
+  }
+}

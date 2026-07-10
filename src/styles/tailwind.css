@@ -1,0 +1,178 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base global: optimizado, mobile-first */
+@layer base {
+  :root {
+    /* Tokens base (default / fallback) */
+    --fed-bg: #000000;
+    --fed-text: #ffffff;
+    --fed-muted: rgba(255, 255, 255, 0.65);
+
+    /* AMUCH (oro/metal) */
+    --amuch-gold: #f6c443;      /* oro principal */
+    --amuch-gold-2: #e7b73e;    /* oro más oscuro */
+    --amuch-metal: #0a0a0a;     /* metal base */
+    --amuch-carbon: #070707;    /* fondo profundo */
+    --amuch-border: rgba(246, 196, 67, 0.22);
+    --amuch-glow: rgba(246, 196, 67, 0.16);
+  }
+
+  html {
+    color-scheme: dark;
+    -webkit-text-size-adjust: 100%;
+    text-rendering: optimizeLegibility;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+    background: var(--fed-bg);
+    color: var(--fed-text);
+    font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Helvetica, Arial, "Apple Color Emoji",
+      "Segoe UI Emoji";
+  }
+
+  /* Mejora UX mobile */
+  a,
+  button {
+    -webkit-tap-highlight-color: transparent;
+  }
+
+  /* Imágenes y media responsive por defecto */
+  img,
+  video {
+    max-width: 100%;
+    height: auto;
+  }
+}
+
+/* Componentes utilitarios */
+@layer components {
+  .fed-container {
+    @apply mx-auto max-w-6xl px-4;
+  }
+
+  /* Card default (se mantiene) */
+  .fed-card {
+    @apply rounded-3xl border border-white/10 bg-white/5;
+  }
+
+  .fed-muted {
+    color: var(--fed-muted);
+  }
+
+  /* =========================
+     AMUCH: helpers “metal/oro”
+     ========================= */
+
+  /* Fondo “carbono” sutil (sin imagen pesada) */
+  .amuch-bg {
+    background:
+      radial-gradient(1200px 600px at 20% 0%, rgba(246, 196, 67, 0.08), transparent 60%),
+      radial-gradient(900px 500px at 85% 10%, rgba(246, 196, 67, 0.05), transparent 55%),
+      linear-gradient(180deg, #000 0%, #000 100%);
+  }
+
+  /* Card metal oscuro */
+  .amuch-card {
+    @apply rounded-3xl border bg-zinc-950/50 backdrop-blur;
+    border-color: var(--amuch-border);
+    box-shadow: 0 12px 40px rgba(0, 0, 0, 0.55);
+  }
+
+  /* Borde dorado suave */
+  .amuch-border {
+    border-color: var(--amuch-border);
+  }
+
+  /* Glow suave (para hover / highlights) */
+  .amuch-glow {
+    box-shadow:
+      0 0 0 1px var(--amuch-border),
+      0 14px 40px rgba(0, 0, 0, 0.6),
+      0 0 26px var(--amuch-glow);
+  }
+
+  /* Badge dorado */
+  .amuch-badge {
+    @apply inline-flex items-center gap-2 rounded-full border px-3 py-1 text-xs;
+    border-color: var(--amuch-border);
+    background: rgba(0, 0, 0, 0.35);
+    color: rgba(255, 255, 255, 0.88);
+  }
+
+  /* Botón primario oro */
+  .amuch-btn-primary {
+    @apply inline-flex items-center justify-center rounded-2xl px-6 py-3 text-sm font-semibold transition;
+    background: var(--amuch-gold);
+    color: #0b0b0b;
+  }
+  .amuch-btn-primary:hover {
+    background: var(--amuch-gold-2);
+  }
+
+  /* Botón secundario (oro outline) */
+  .amuch-btn-secondary {
+    @apply inline-flex items-center justify-center rounded-2xl border px-6 py-3 text-sm font-semibold transition;
+    border-color: var(--amuch-border);
+    background: rgba(246, 196, 67, 0.08);
+    color: rgba(255, 255, 255, 0.92);
+  }
+  .amuch-btn-secondary:hover {
+    background: rgba(246, 196, 67, 0.14);
+  }
+
+  /* Link dorado */
+  .amuch-link {
+    color: var(--amuch-gold);
+    text-underline-offset: 4px;
+  }
+  .amuch-link:hover {
+    color: var(--amuch-gold-2);
+  }
+}
+
+/* ===========================================================
+   ACORFFI — Sistema de tema (claro / oscuro) por variables.
+   El toggle setea data-theme="dark" en <html>; todo reacciona.
+   =========================================================== */
+@layer base {
+  :root {
+    /* Acentos (constantes en ambos modos) */
+    --acor-celeste: #C9A227;
+    --acor-rojo: #E03A47;
+    --acor-verde: #2FA66A;
+    --acor-navy: #0E3A5A;
+    --acor-oro: #C9A227;
+    --acor-oro-soft: rgba(201, 162, 39, 0.14);
+
+    /* Superficies y texto — MODO CLARO */
+    --acor-bg: #FFFFFF;
+    --acor-bg2: #F4F7FA;
+    --acor-surface: #FFFFFF;
+    --acor-ink: #15293A;
+    --acor-muted: #5B6B78;
+    --acor-stroke: #DCE4EC;
+    --acor-header: rgba(255, 255, 255, 0.9);
+  }
+
+  :root[data-theme="dark"] {
+    /* Superficies y texto — MODO OSCURO */
+    --acor-bg: #0A1622;
+    --acor-bg2: #0E1F2E;
+    --acor-surface: #12283A;
+    --acor-ink: #EAF1F7;
+    --acor-muted: #9DB0BD;
+    --acor-stroke: rgba(255, 255, 255, 0.10);
+    --acor-header: rgba(10, 22, 34, 0.85);
+  }
+
+  /* El body sigue el tema (evita flashes y deja el fondo correcto) */
+  body {
+    background: var(--acor-bg);
+    color: var(--acor-ink);
+    transition: background-color 0.3s ease, color 0.3s ease;
+  }
+}

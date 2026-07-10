@@ -1,0 +1,37 @@
+
+{
+  "title": "Novedades",
+  "subtitle": "Noticias, comunicados y actualizaciones oficiales.",
+  "items": [
+    {
+      "id": "nov-1",
+      "fecha": "2026-02-20",
+      "titulo": "Se habilitaron las inscripciones para el Torneo Provincial",
+      "resumen": "Ya podés inscribirte desde el calendario. Cupos limitados.",
+      "cover": "shared/novedades/image1.jpg",
+      "cuerpo": "Desde hoy quedan habilitadas las inscripciones. Recordá revisar el reglamento y confirmar tu categoría. Ante dudas, escribinos por WhatsApp.",
+      "galeria": ["shared/novedades/image1.jpg", "shared/novedades/image2.jpg"],
+      "tags": ["inscripciones", "calendario"]
+    },
+    {
+      "id": "nov-2",
+      "fecha": "2026-02-10",
+      "titulo": "Actualización de reglamentos 2026",
+      "resumen": "Se publicó la versión actualizada de reglamentos y anexos.",
+      "cover": "shared/novedades/image2.jpg",
+      "cuerpo": "Publicamos una nueva versión con aclaraciones de categorías, equipamiento y penalizaciones. Recomendamos descargar la versión vigente antes de competir.",
+      "galeria": ["shared/novedades/image2.jpg"],
+      "tags": ["reglamentos"]
+    },
+    {
+      "id": "nov-3",
+      "fecha": "2026-01-28",
+      "titulo": "Nueva galería: temporada 2025",
+      "resumen": "Subimos fotos de los eventos destacados y premiaciones.",
+      "cover": "shared/novedades/image3.jpg",
+      "cuerpo": "Ya está disponible la galería de la temporada anterior con fotos por fecha. Si querés que agreguemos tu álbum, contactanos.",
+      "galeria": ["shared/novedades/image3.jpg", "shared/novedades/image1.jpg"],
+      "tags": ["galeria"]
+    }
+  ]
+}

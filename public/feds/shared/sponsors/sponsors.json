@@ -1,0 +1,9 @@
+{
+  "title": "Sponsors",
+  "items": [
+    { "name": "Fitness Sport", "logo": "/feds/shared/sponsors/fitnessSport.jpeg", "url": "#" },
+    { "name": "Mega Mass", "logo": "/feds/shared/sponsors/megaMass.jpeg", "url": "#" },
+    { "name": "Sanson Gym", "logo": "/feds/shared/sponsors/sansonGym.jpeg", "url": "#" },
+    { "name": "Technical Fitness", "logo": "/feds/shared/sponsors/technicalFitness.jpeg", "url": "#" }
+  ]
+}

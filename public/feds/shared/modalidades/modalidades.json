@@ -1,0 +1,608 @@
+{
+  "items": [
+    {
+      "id": "bikini-fitness",
+      "titulo": "Bikini Fitness",
+      "categoria": "Femenino",
+      "intro": "Modalidad enfocada en estética, simetría, tono muscular y presencia escénica. Se busca un look atlético y armónico, sin exceso de masa.",
+      "detalle": "Bikini Fitness prioriza una estética femenina atlética, con buena condición, líneas limpias y proporción general. La evaluación suele poner mucho peso en la presentación (postura, caminar, transiciones) además del físico. Es clave entender el formato de rondas y las pautas de vestimenta para cada instancia.\n\nRecomendación: practicá pasarela/presentación y trabajá una condición saludable y simétrica, evitando marcaciones excesivas que no correspondan al criterio de la categoría.",
+      "detalleBullets": [
+        "Se prioriza estética + simetría + tono",
+        "Importa mucho la presentación escénica",
+        "Respetar vestimenta y pautas por ronda"
+      ],
+      "idealPara": [
+        "Atletas con estética atlética, cintura definida y buena proporción",
+        "Quienes disfrutan trabajar presentación y presencia escénica",
+        "Competidores que buscan un look fitness sin exceso de masa"
+      ],
+      "seEvalua": [
+        "Simetría y proporción general",
+        "Tono y condición (sin exceso)",
+        "Postura, presencia, caminar y transiciones",
+        "Presentación acorde a reglamento (peinado/maquillaje/atuendo)"
+      ],
+      "rondas": [
+        "Comparaciones / presentación (según reglamento)",
+        "Finales (según formato oficial del evento)"
+      ],
+      "vestimenta": [
+        "Bikini reglamentario (modelo/colores según manual)",
+        "Accesorios y presentación según reglamento vigente"
+      ],
+      "tips": [
+        "Entrená pasarela y transiciones tanto como el físico",
+        "Trabajá simetría (hombros/glúteos/piernas) sin perder armonía",
+        "No improvises: revisá el manual para evitar penalizaciones"
+      ],
+      "reglamentoId": "bikini-fitness"
+    },
+    {
+      "id": "wellness-fitness",
+      "titulo": "Wellness Fitness",
+      "categoria": "Femenino",
+      "intro": "Modalidad que destaca un desarrollo más marcado en tren inferior (piernas/glúteos) manteniendo estética, femineidad y proporción.",
+      "detalle": "Wellness busca una estética atlética con énfasis en tren inferior. No es solo “más piernas”: también se evalúa armonía y equilibrio, evitando desproporciones extremas. La condición debe ser correcta, sin parecer “demasiado dura” si el reglamento lo penaliza.\n\nLa presentación importa: postura, sonrisa, control corporal. La clave es un look fuerte en piernas/glúteos, pero con línea superior cuidada y cintura armónica.",
+      "detalleBullets": [
+        "Énfasis en tren inferior, pero con armonía",
+        "Estética atlética y femenina",
+        "Presentación y postura son claves"
+      ],
+      "idealPara": [
+        "Atletas con buen desarrollo de piernas/glúteos",
+        "Quienes entrenan fuerte tren inferior y mantienen estética general",
+        "Competidores que buscan una categoría con “look wellness”"
+      ],
+      "seEvalua": [
+        "Proporción general con énfasis inferior",
+        "Condición y tono adecuado a la categoría",
+        "Presentación y presencia escénica"
+      ],
+      "rondas": [
+        "Comparaciones según manual",
+        "Final según formato del evento"
+      ],
+      "vestimenta": [
+        "Bikini reglamentario (según pautas de wellness)",
+        "Presentación (peinado/maquillaje) según reglamento"
+      ],
+      "tips": [
+        "Buscá armonía: no descuides espalda/hombros",
+        "Cuidá postura: resalta la línea sin exagerar",
+        "Chequeá el manual para poses/criterios específicos"
+      ],
+      "reglamentoId": "wellness-fitness"
+    },
+    {
+      "id": "womens-fit-model",
+      "titulo": "Women’s Fit Model",
+      "categoria": "Femenino",
+      "intro": "Categoría orientada a estética y presentación. Se busca un físico fitness armónico, con tono y buena presencia.",
+      "detalle": "Women’s Fit Model suele priorizar un look “fit” y elegante: proporción, cintura armónica, tono saludable y presencia escénica. Es una modalidad donde la presentación y la estética general tienen mucho peso.\n\nIdeal si buscás competir con un físico atlético sin ir a un desarrollo muscular extremo. Lo clave es ajustar vestimenta y formato de presentación al manual para evitar errores.",
+      "detalleBullets": [
+        "Look fitness armónico y estético",
+        "Presentación/presencia muy importante",
+        "Condición cuidada, no extrema"
+      ],
+      "idealPara": [
+        "Atletas con físico fitness y buena línea estética",
+        "Quienes disfrutan trabajar presentación y detalles",
+        "Competidoras que buscan una categoría “model” fitness"
+      ],
+      "seEvalua": [
+        "Estética general y proporción",
+        "Tono y condición",
+        "Presencia escénica / presentación"
+      ],
+      "rondas": [
+        "Presentación y comparación según manual",
+        "Final según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (ver manual)",
+        "Detalles de presentación según pautas"
+      ],
+      "tips": [
+        "Trabajá postura, caminar y transiciones",
+        "Cuidá detalles (cabello, maquillaje, accesorios permitidos)",
+        "Leé el manual para formato y criterios exactos"
+      ],
+      "reglamentoId": "womens-fit-model"
+    },
+    {
+      "id": "body-fitness",
+      "titulo": "Body Fitness",
+      "categoria": "Femenino",
+      "intro": "Modalidad con mayor desarrollo muscular que Bikini/Wellness, buscando simetría, proporción y condición, manteniendo estética.",
+      "detalle": "Body Fitness evalúa un físico más desarrollado y atlético, con buena densidad y simetría, sin llegar a extremos de categorías más pesadas. La condición y la presentación siguen siendo fundamentales.\n\nEs importante dominar poses y transiciones, ya que el juzgamiento incluye comparaciones y criterios técnicos. La simetría total (arriba/abajo) pesa mucho.",
+      "detalleBullets": [
+        "Más desarrollo muscular que Bikini/Wellness",
+        "Simetría y condición muy relevantes",
+        "Poses y comparaciones según manual"
+      ],
+      "idealPara": [
+        "Atletas con base muscular y buena simetría",
+        "Competidoras con tren superior trabajado y equilibrio general",
+        "Quienes disfrutan una evaluación más “técnica”"
+      ],
+      "seEvalua": [
+        "Simetría, proporción y densidad muscular",
+        "Condición (definición/tono) adecuada",
+        "Presentación y poses"
+      ],
+      "rondas": [
+        "Comparaciones y poses (según manual)",
+        "Final y rutina según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (según manual)",
+        "Presentación conforme a pautas"
+      ],
+      "tips": [
+        "Entrená poses (no lo dejes para el final)",
+        "Buscá equilibrio: piernas/glúteos + espalda/hombros",
+        "Revisá el manual por poses obligatorias"
+      ],
+      "reglamentoId": "body-fitness"
+    },
+    {
+      "id": "womens-physique",
+      "titulo": "Women’s Physique",
+      "categoria": "Femenino",
+      "intro": "Categoría con mayor masa muscular y condición. Se evalúa desarrollo, simetría, definición y capacidad de presentación con poses.",
+      "detalle": "Women’s Physique requiere un desarrollo muscular significativo y una condición marcada. La evaluación considera masa, forma, simetría y presentación. Las poses obligatorias y el control escénico son parte central.\n\nEs importante ajustar el look al criterio de la categoría: buena dureza y separación, sin perder estética. La rutina/poses y la presencia en tarima impactan fuertemente.",
+      "detalleBullets": [
+        "Mayor masa muscular y condición",
+        "Poses obligatorias y control escénico",
+        "Simetría y calidad muscular"
+      ],
+      "idealPara": [
+        "Atletas con alto nivel de desarrollo muscular",
+        "Competidoras con buena capacidad de poseado",
+        "Quienes buscan una categoría más exigente en condición"
+      ],
+      "seEvalua": [
+        "Masa y calidad muscular",
+        "Simetría y proporción",
+        "Condición/definición",
+        "Presentación y poses obligatorias"
+      ],
+      "rondas": [
+        "Comparaciones según manual",
+        "Poses obligatorias / final según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (ver manual)",
+        "Detalles según pautas oficiales"
+      ],
+      "tips": [
+        "Practicar poses obligatorias con coach",
+        "Buscar simetría total, especialmente espalda y piernas",
+        "Chequeá penalizaciones y criterios del manual"
+      ],
+      "reglamentoId": "womens-physique"
+    },
+    {
+      "id": "mens-physique",
+      "titulo": "Men’s Physique",
+      "categoria": "Masculino",
+      "intro": "Categoría estética atlética masculina. Se evalúa simetría, tono, presencia y presentación en cuartos de giro / comparaciones.",
+      "detalle": "Men’s Physique se enfoca en un look atlético, simétrico y estético, con énfasis en V-shape (hombros/espalda/cintura). La condición debe ser buena, sin llegar a un extremo de masa.\n\nLa presentación es crucial: postura, transiciones, confianza escénica. Es común que la comparación incluya giros y líneas generales según manual.",
+      "detalleBullets": [
+        "Look atlético y estético (V-shape)",
+        "Condición buena sin exceso de masa",
+        "Presentación y comparaciones oficiales"
+      ],
+      "idealPara": [
+        "Atletas con buena estética y cintura armónica",
+        "Quienes priorizan simetría y presentación",
+        "Competidores con enfoque fitness/atlético"
+      ],
+      "seEvalua": [
+        "Simetría y estética general",
+        "Condición y tono",
+        "Presentación / presencia",
+        "Formato de comparación según manual"
+      ],
+      "rondas": [
+        "Comparaciones / cuartos de giro (según manual)",
+        "Finales según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (ver manual)"
+      ],
+      "tips": [
+        "Practicá postura y transiciones para destacar líneas",
+        "No descuides piernas (aunque no siempre sea el foco visual)",
+        "Leé el manual para formato exacto de giros"
+      ],
+      "reglamentoId": "mens-physique"
+    },
+    {
+      "id": "muscular-mens-physique",
+      "titulo": "Muscular Men’s Physique",
+      "categoria": "Masculino",
+      "intro": "Versión más muscular de Men’s Physique. Se mantiene el criterio estético, con mayor densidad y presencia.",
+      "detalle": "Muscular Men’s Physique eleva el nivel de desarrollo muscular respecto de Men’s Physique, sin salir del criterio estético. El objetivo es un físico más denso, manteniendo proporción, cintura razonable y buena condición.\n\nLa presentación sigue siendo clave: postura, confianza y control corporal. Revisar el manual es fundamental para criterios específicos.",
+      "detalleBullets": [
+        "Más densidad muscular que Men’s Physique",
+        "Mantiene estética y proporción",
+        "Presentación y formato según reglamento"
+      ],
+      "idealPara": [
+        "Atletas con mayor masa pero estética cuidada",
+        "Competidores que ya “quedan grandes” para Men’s Physique",
+        "Quienes mantienen líneas y V-shape"
+      ],
+      "seEvalua": [
+        "Densidad muscular",
+        "Simetría/proporción",
+        "Condición",
+        "Presencia escénica"
+      ],
+      "rondas": [
+        "Comparaciones según manual",
+        "Final según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (ver manual)"
+      ],
+      "tips": [
+        "Cuidá la cintura: masa sí, pero con estética",
+        "Equilibrá tren superior e inferior",
+        "Leé criterios y posibles penalizaciones"
+      ],
+      "reglamentoId": "muscular-mens-physique"
+    },
+    {
+      "id": "mens-bodybuilding",
+      "titulo": "Fisicoculturismo (Men’s Bodybuilding)",
+      "categoria": "Fisicoculturismo",
+      "intro": "Categoría clásica de fisicoculturismo. Se evalúa masa muscular, simetría, condición, poses obligatorias y poseado libre.",
+      "detalle": "Men’s Bodybuilding es la categoría donde la masa muscular, la densidad, la condición y la simetría se evalúan con mayor exigencia. El poseado es determinante: poses obligatorias y rutina libre según fases.\n\nLa preparación suele incluir tanto físico como práctica intensa de poses. La evaluación contempla separación muscular, proporción y presentación completa.",
+      "detalleBullets": [
+        "Mayor exigencia en masa y condición",
+        "Poses obligatorias + poseado libre",
+        "Simetría y densidad muscular"
+      ],
+      "idealPara": [
+        "Atletas con desarrollo muscular alto",
+        "Competidores con experiencia en poseado",
+        "Quienes buscan la categoría clásica del culturismo"
+      ],
+      "seEvalua": [
+        "Masa muscular, densidad y calidad",
+        "Condición (definición/separación)",
+        "Simetría/proporción",
+        "Presentación y poseado"
+      ],
+      "rondas": [
+        "Eliminatorias / semifinales / finales (según manual)",
+        "Rutina libre según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (ver manual)"
+      ],
+      "tips": [
+        "Entrená poses semanalmente (no al final)",
+        "Cuidá piernas y espalda: suelen definir resultados",
+        "Revisá el manual para fases y poses oficiales"
+      ],
+      "reglamentoId": "mens-bodybuilding"
+    },
+    {
+      "id": "classic-bodybuilding",
+      "titulo": "Culturismo Clásico (Classic Bodybuilding)",
+      "categoria": "Fisicoculturismo",
+      "intro": "Categoría con relación talla/peso. Se busca estética, proporción y presentación en estilo clásico.",
+      "detalle": "Classic Bodybuilding combina criterios de fisicoculturismo con una mirada más “clásica” de proporciones. Suele incluir relación talla/peso, por lo que el encuadre en la división es parte del proceso.\n\nSe valora simetría, estética y presentación, con poses en estilo clásico. Es fundamental conocer el esquema de clasificación y poses del manual.",
+      "detalleBullets": [
+        "Relación talla/peso",
+        "Énfasis en estética y proporción",
+        "Poses y fases según manual"
+      ],
+      "idealPara": [
+        "Atletas con estética clásica y buena simetría",
+        "Competidores que encajan bien en divisiones talla/peso",
+        "Quienes priorizan proporción por sobre volumen extremo"
+      ],
+      "seEvalua": [
+        "Proporción y simetría",
+        "Condición y estética",
+        "Presentación / poseado clásico"
+      ],
+      "rondas": [
+        "Fases y comparaciones según manual",
+        "Final según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (ver manual)"
+      ],
+      "tips": [
+        "Confirmá tu división talla/peso con anticipación",
+        "Entrená poses clásicas (líneas y control)",
+        "Cuidá equilibrio total (piernas, cintura, espalda)"
+      ],
+      "reglamentoId": "classic-bodybuilding"
+    },
+    {
+      "id": "games-classic-bodybuilding",
+      "titulo": "Games Classic Bodybuilding",
+      "categoria": "Fisicoculturismo",
+      "intro": "Variante Classic con lineamientos específicos (formato Games). Revisar manual para fases y criterios particulares.",
+      "detalle": "Games Classic Bodybuilding es una modalidad con especificaciones propias dentro del marco Classic. Puede incluir formatos, fases o criterios adaptados al circuito Games.\n\nLa recomendación es leer el manual completo para entender exactamente el formato, la evaluación y la presentación requerida en cada fase.",
+      "detalleBullets": [
+        "Lineamientos y fases propias",
+        "Criterios específicos del formato Games",
+        "Consultar poses y evaluación en el manual"
+      ],
+      "idealPara": [
+        "Competidores que participan del formato Games",
+        "Atletas con estética Classic que se ajustan al reglamento Games"
+      ],
+      "seEvalua": [
+        "Según manual Games (criterios específicos)",
+        "Estética, condición, simetría y presentación"
+      ],
+      "rondas": [
+        "Fases según manual Games",
+        "Final según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (ver manual)"
+      ],
+      "tips": [
+        "Leé el manual completo: el formato es clave",
+        "Practicá presentación según lo que pida el reglamento"
+      ],
+      "reglamentoId": "games-classic-bodybuilding"
+    },
+    {
+      "id": "classic-physique",
+      "titulo": "Classic Physique",
+      "categoria": "Fisicoculturismo",
+      "intro": "Modalidad estética clásica con relación talla/peso. Se prioriza simetría, proporción, líneas y presentación.",
+      "detalle": "Classic Physique apunta a un look de “era dorada”: cintura armónica, hombros y espalda marcados, piernas proporcionadas y una presentación prolija. Suele encuadrarse por talla/peso y enfatiza el poseado clásico.\n\nEs crucial trabajar la estética y la presentación: transiciones limpias, control y poses que destaquen líneas.",
+      "detalleBullets": [
+        "Relación talla/peso",
+        "Estética clásica y líneas",
+        "Poseado clásico y presentación"
+      ],
+      "idealPara": [
+        "Atletas con buena simetría y cintura armónica",
+        "Competidores que disfrutan el poseado clásico",
+        "Quienes priorizan estética sobre volumen extremo"
+      ],
+      "seEvalua": [
+        "Simetría y proporción",
+        "Condición y estética",
+        "Presentación / poses clásicas"
+      ],
+      "rondas": [
+        "Comparaciones según manual",
+        "Final y poses según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (ver manual)"
+      ],
+      "tips": [
+        "Entrená poseado clásico con detalle",
+        "Cuidá la cintura y el V-shape",
+        "Confirmá división talla/peso si aplica"
+      ],
+      "reglamentoId": "classic-physique"
+    },
+    {
+      "id": "mixed-pairs",
+      "titulo": "Fisicoculturismo Parejas (Mixed Pairs)",
+      "categoria": "Parejas",
+      "intro": "Modalidad en pareja evaluada como unidad. Se valora armonía, sincronización y presentación conjunta.",
+      "detalle": "Mixed Pairs evalúa a la pareja como conjunto. No es solo el físico individual: también cuentan la armonía, coordinación, transiciones y presentación.\n\nLa preparación debe incluir práctica de rutina/poses en conjunto, cuidando tiempos y alineación. Revisar combinaciones habilitadas y formato exacto en el manual.",
+      "detalleBullets": [
+        "Se evalúa la pareja como unidad",
+        "Sincronización y armonía importan mucho",
+        "Formato y combinaciones según manual"
+      ],
+      "idealPara": [
+        "Parejas que entrenan y ensayan juntas",
+        "Atletas con buena coordinación escénica",
+        "Competidores que disfrutan rutina y presentación conjunta"
+      ],
+      "seEvalua": [
+        "Armonía y coordinación",
+        "Presentación conjunta",
+        "Condición y estética individual (según criterio)"
+      ],
+      "rondas": [
+        "Presentación / rutina según manual",
+        "Comparaciones según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (ver manual)"
+      ],
+      "tips": [
+        "Ensayen rutina completa muchas veces",
+        "Alineen poses y tiempos",
+        "Cuiden la armonía visual como conjunto"
+      ],
+      "reglamentoId": "mixed-pairs"
+    },
+    {
+      "id": "womens-fitness",
+      "titulo": "Fitness Coreográfico Femenino (Women’s Fitness / Acrobatic Fitness)",
+      "categoria": "Fitness",
+      "intro": "Modalidad que combina evaluación física con rutina coreográfica/acrobática. Se juzga performance y físico.",
+      "detalle": "Women’s Fitness integra dos mundos: condición física y ejecución de rutina. La coreografía, energía, técnica y ejecución influyen tanto como el físico.\n\nEs fundamental entender qué se evalúa en cada fase (comparación vs rutina), y ajustar vestimenta/elementos a lo que permita el reglamento.",
+      "detalleBullets": [
+        "Físico + performance",
+        "Rutina coreográfica/acrobática",
+        "Vestimenta y formato según fase"
+      ],
+      "idealPara": [
+        "Atletas con experiencia en coreografías",
+        "Competidoras con buena coordinación y técnica",
+        "Quienes disfrutan escenario y performance"
+      ],
+      "seEvalua": [
+        "Condición y estética",
+        "Ejecución técnica de la rutina",
+        "Creatividad/presentación (según reglamento)",
+        "Presencia escénica"
+      ],
+      "rondas": [
+        "Rutina coreográfica",
+        "Comparación/poses (según manual)"
+      ],
+      "vestimenta": [
+        "Indumentaria específica por ronda (ver manual)"
+      ],
+      "tips": [
+        "Elegí una rutina acorde a tu nivel",
+        "Ensayá técnica + resistencia",
+        "Chequeá reglas de elementos/vestimenta"
+      ],
+      "reglamentoId": "womens-fitness"
+    },
+    {
+      "id": "mens-fitness",
+      "titulo": "Fitness Coreográfico Masculino (Men’s Fitness)",
+      "categoria": "Fitness",
+      "intro": "Modalidad masculina con rutina coreográfica y evaluación física. Se valora físico, técnica, ejecución y presencia.",
+      "detalle": "Men’s Fitness combina evaluación de físico con performance en rutina. La ejecución, energía y técnica son determinantes, además de la condición física.\n\nPuede tener divisiones por edad (ej: junior/senior), por lo que conviene revisar el manual completo antes de inscribirse.",
+      "detalleBullets": [
+        "Físico + rutina coreográfica",
+        "Técnica y presencia escénica",
+        "Divisiones por edad según manual"
+      ],
+      "idealPara": [
+        "Atletas con coordinación y buen control corporal",
+        "Competidores que disfrutan performance",
+        "Quienes combinan físico con habilidad escénica"
+      ],
+      "seEvalua": [
+        "Condición física",
+        "Ejecución de rutina",
+        "Presencia escénica",
+        "Cumplimiento del formato oficial"
+      ],
+      "rondas": [
+        "Rutina coreográfica",
+        "Comparaciones según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria según fase (ver manual)"
+      ],
+      "tips": [
+        "Entrená la rutina como bloque completo",
+        "Cuidá transiciones y control",
+        "Revisá divisiones por edad/categoría"
+      ],
+      "reglamentoId": "mens-fitness"
+    },
+    {
+      "id": "mens-fit-model",
+      "titulo": "Fit Model Masculino",
+      "categoria": "Model",
+      "intro": "Categoría orientada a estética, proporción y presentación. Se busca un look atlético y armónico.",
+      "detalle": "Fit Model Masculino suele evaluar estética general, tono atlético y presencia en tarima. El formato puede dividirse por altura, por lo que el reglamento es clave para ubicarse correctamente.\n\nLa presentación (postura, caminar, control escénico) es muy importante en esta modalidad.",
+      "detalleBullets": [
+        "Estética y proporción",
+        "Presentación/presencia relevante",
+        "Divisiones por altura según manual"
+      ],
+      "idealPara": [
+        "Atletas con look atlético y estética cuidada",
+        "Competidores que priorizan presencia escénica",
+        "Quienes no buscan una categoría de masa extrema"
+      ],
+      "seEvalua": [
+        "Proporción y simetría",
+        "Condición atlética",
+        "Presentación / pose"
+      ],
+      "rondas": [
+        "Presentación y comparación según manual",
+        "Final según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (ver manual)"
+      ],
+      "tips": [
+        "Trabajá postura, caminar y control",
+        "Cuidá líneas limpias (hombros/cintura)",
+        "Revisá divisiones por altura"
+      ],
+      "reglamentoId": "mens-fit-model"
+    },
+    {
+      "id": "fit-pairs",
+      "titulo": "Fit Pairs (Parejas Fitness)",
+      "categoria": "Parejas",
+      "intro": "Parejas con conformación definida por reglamento. Evaluación conjunta de armonía, presentación y coordinación.",
+      "detalle": "Fit Pairs evalúa a la pareja como conjunto, buscando armonía y una presentación coordinada. La conformación de pareja y criterios específicos se detallan en el manual.\n\nLa clave es ensayar juntos: tiempos, poses y transiciones. También revisar qué combinaciones están habilitadas.",
+      "detalleBullets": [
+        "Evaluación conjunta y armonía",
+        "Conformación de pareja según reglamento",
+        "Presentación coordinada"
+      ],
+      "idealPara": [
+        "Parejas con buena coordinación y química escénica",
+        "Atletas que entrenan y ensayan juntos",
+        "Competidores que disfrutan formato en pareja"
+      ],
+      "seEvalua": [
+        "Armonía y sincronización",
+        "Presentación conjunta",
+        "Condición y estética (según criterio)"
+      ],
+      "rondas": [
+        "Comparación / presentación según manual",
+        "Final según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (ver manual)"
+      ],
+      "tips": [
+        "Ensayen rutina completa con tiempos claros",
+        "Cuiden poses espejo y transiciones",
+        "Revisen combinaciones habilitadas"
+      ],
+      "reglamentoId": "fit-pairs"
+    },
+    {
+      "id": "mens-wheelchair",
+      "titulo": "Men’s Wheelchair",
+      "categoria": "Adaptado",
+      "intro": "Categoría adaptada en silla de ruedas. Se evalúa físico, simetría, condición y presentación con excepciones de poses según manual.",
+      "detalle": "Men’s Wheelchair adapta criterios del fisicoculturismo a una modalidad en silla de ruedas. El reglamento detalla excepciones de poses y formato de rondas.\n\nLa presentación y el control en tarima son importantes: postura, confianza y claridad en la ejecución de poses permitidas.",
+      "detalleBullets": [
+        "Categoría adaptada (silla de ruedas)",
+        "Rondas similares a fisicoculturismo",
+        "Excepciones de poses según manual"
+      ],
+      "idealPara": [
+        "Atletas en silla de ruedas",
+        "Competidores que buscan progresar en físico y presentación",
+        "Quienes se ajustan a los criterios adaptados del manual"
+      ],
+      "seEvalua": [
+        "Simetría y proporción (según manual)",
+        "Condición y tono muscular",
+        "Presencia en tarima"
+      ],
+      "rondas": [
+        "Comparaciones / poses según manual",
+        "Final según reglamento"
+      ],
+      "vestimenta": [
+        "Indumentaria reglamentaria (ver manual)"
+      ],
+      "tips": [
+        "Revisá excepciones de poses en el manual",
+        "Practicá presentación y control en tarima",
+        "Cuidá postura y ejecución clara"
+      ],
+      "reglamentoId": "mens-wheelchair"
+    }
+  ]
+}

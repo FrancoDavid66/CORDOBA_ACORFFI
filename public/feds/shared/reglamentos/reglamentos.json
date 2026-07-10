@@ -1,0 +1,216 @@
+{
+  "docs": [
+    {
+      "id": "bikini-fitness",
+      "titulo": "Manual de Bikini Fitness",
+      "descripcion": "Reglas, rondas, vestimenta y criterios de evaluación para Bikini Fitness.",
+      "categoria": "Femenino",
+      "tags": ["bikini", "fitness", "vestimenta", "evaluación", "rondas"],
+      "file": "reglamentos/1-Manual-de-BIKINI-FITNESS.pdf",
+      "updated": "2026-01-01",
+      "obligatorio": true,
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Rondas y comparación según reglamento.", "Vestimenta y presentación según manual.", "Criterios: simetría, tono, presencia escénica."] }
+      ]
+    },
+    {
+      "id": "wellness-fitness",
+      "titulo": "Manual de Wellness Fitness",
+      "descripcion": "Reglas, vestimenta, categorías y criterios de evaluación para Wellness Fitness.",
+      "categoria": "Femenino",
+      "tags": ["wellness", "fitness", "evaluación", "rondas", "presentación"],
+      "file": "reglamentos/2-Manual-de-WELLNESS-FITNESS.pdf",
+      "updated": "2026-01-01",
+      "obligatorio": true,
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Evaluación estética/deportiva según manual.", "Rondas y comparaciones oficiales.", "Presentación y lineamientos de vestimenta."] }
+      ]
+    },
+    {
+      "id": "womens-fit-model",
+      "titulo": "Manual de Women’s Fit Model",
+      "descripcion": "Reglamento y criterios de evaluación para Women’s Fit Model.",
+      "categoria": "Femenino",
+      "tags": ["fit model", "women", "presentación", "estética", "rondas"],
+      "file": "reglamentos/3-Manual-de-WOMENS-FIT-MODEL.pdf",
+      "updated": "2026-01-01",
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Divisiones y formato según manual.", "Evaluación de estética, tono y presencia.", "Vestimenta y rondas oficiales."] }
+      ]
+    },
+    {
+      "id": "body-fitness",
+      "titulo": "Manual de Body Fitness",
+      "descripcion": "Reglas y criterios para Body Fitness: evaluación, presentación y rondas.",
+      "categoria": "Femenino",
+      "tags": ["body fitness", "simetría", "evaluación", "poses", "rondas"],
+      "file": "reglamentos/4-Manual-de-BODY-FITNESS.pdf",
+      "updated": "2026-01-01",
+      "obligatorio": true,
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Criterios: simetría, proporción, condición y presentación.", "Rondas/poses según reglamento.", "Lineamientos de vestimenta."] }
+      ]
+    },
+    {
+      "id": "womens-physique",
+      "titulo": "Manual de Women’s Physique",
+      "descripcion": "Reglas y criterios oficiales para Women’s Physique.",
+      "categoria": "Femenino",
+      "tags": ["women", "physique", "poses", "evaluación", "condición"],
+      "file": "reglamentos/5-Manual-de-WOMENS-PHYSIQUE.pdf",
+      "updated": "2026-01-01",
+      "obligatorio": true,
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Evaluación muscular, simetría y condición.", "Poses obligatorias y rondas según manual.", "Presentación y reglamento de indumentaria."] }
+      ]
+    },
+    {
+      "id": "mens-physique",
+      "titulo": "Manual de Men’s Physique",
+      "descripcion": "Reglas y criterios oficiales para Men’s Physique.",
+      "categoria": "Masculino",
+      "tags": ["men", "physique", "evaluación", "presentación", "cuartos de giro"],
+      "file": "reglamentos/6-Manual-de-MENS-PHYSIQUE.pdf",
+      "updated": "2026-01-01",
+      "obligatorio": true,
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Evaluación estética/deportiva y presencia.", "Formato de comparación según manual.", "Vestimenta y presentación reglamentarias."] }
+      ]
+    },
+    {
+      "id": "muscular-mens-physique",
+      "titulo": "Manual de Muscular Men’s Physique",
+      "descripcion": "Reglas y criterios oficiales para Muscular Men’s Physique.",
+      "categoria": "Masculino",
+      "tags": ["muscular", "men", "physique", "evaluación", "rondas"],
+      "file": "reglamentos/7-Manual-de-MUSCULAR-MENS-PHYSIQUE.pdf",
+      "updated": "2026-01-01",
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Categoría muscular con criterios específicos.", "Rondas y comparaciones según reglamento.", "Vestimenta/presentación oficial."] }
+      ]
+    },
+    {
+      "id": "mens-bodybuilding",
+      "titulo": "Manual de Fisicoculturismo (Men’s Bodybuilding)",
+      "descripcion": "Manual general de Men’s Bodybuilding: rondas, poses y evaluación.",
+      "categoria": "Fisicoculturismo",
+      "tags": ["bodybuilding", "men", "poses", "evaluación", "rondas"],
+      "file": "reglamentos/8-Manual-de-FISICOCULTURISMO-MENS-BODYBUILDING.pdf",
+      "updated": "2026-01-01",
+      "obligatorio": true,
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Rondas: eliminatorias/semifinales/finales según manual.", "Poses obligatorias y poseado libre.", "Criterios: masa, simetría, condición y presentación."] }
+      ]
+    },
+    {
+      "id": "classic-bodybuilding",
+      "titulo": "Manual de Culturismo Clásico (Classic Bodybuilding)",
+      "descripcion": "Reglas y criterios para Classic Bodybuilding.",
+      "categoria": "Fisicoculturismo",
+      "tags": ["classic", "bodybuilding", "talla/peso", "poses", "evaluación"],
+      "file": "reglamentos/9-Manual-de-CULTURISMO-CLASICO-CLASSIC-BODYBUILDING.pdf",
+      "updated": "2026-01-01",
+      "obligatorio": true,
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Categoría con relación talla/peso.", "Criterios: simetría, proporción y presentación.", "Poses y fases según manual."] }
+      ]
+    },
+    {
+      "id": "games-classic-bodybuilding",
+      "titulo": "Manual de Games Classic Bodybuilding",
+      "descripcion": "Modalidad de Classic orientada a ciclo regional/continental con especificaciones propias.",
+      "categoria": "Fisicoculturismo",
+      "tags": ["games", "classic", "bodybuilding", "fases", "evaluación"],
+      "file": "reglamentos/10-Manual-de-GAMES-CLASSIC-BODYBUILDING.pdf",
+      "updated": "2026-01-01",
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Modalidad Games con lineamientos propios.", "Fases y evaluación según reglamento.", "Consultar poses/criterios del manual."] }
+      ]
+    },
+    {
+      "id": "classic-physique",
+      "titulo": "Manual de Classic Physique",
+      "descripcion": "Reglas, criterios y formato de competencia para Classic Physique.",
+      "categoria": "Fisicoculturismo",
+      "tags": ["classic physique", "talla/peso", "simetría", "estética", "poses"],
+      "file": "reglamentos/11-Manual-de-CLASSIC-PHYSIQUE.pdf",
+      "updated": "2026-01-01",
+      "obligatorio": true,
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Modalidad con relación talla/peso.", "Énfasis en estética clásica y simetría.", "Poses/rondas según manual."] }
+      ]
+    },
+    {
+      "id": "mixed-pairs",
+      "titulo": "Manual de Fisicoculturismo Parejas (Mixed Pairs)",
+      "descripcion": "Parejas evaluadas como unidad. Combinaciones habilitadas, formato y criterios.",
+      "categoria": "Parejas",
+      "tags": ["mixed pairs", "parejas", "poses", "rutina", "evaluación conjunta"],
+      "file": "reglamentos/12-Manual-de-FISICOCULTURISMO-PAREJAS-MIXED-PAIRS.pdf",
+      "updated": "2026-01-01",
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Categoría única.", "La pareja se evalúa como conjunto.", "Formato de presentación según manual.", "Ver combinaciones habilitadas en el reglamento."] }
+      ]
+    },
+    {
+      "id": "womens-fitness",
+      "titulo": "Manual de Fitness Coreográfico Femenino (Women’s Fitness / Acrobatic Fitness)",
+      "descripcion": "Reglas de Women’s Fitness (Acrobatic Fitness): rondas, categorías, vestimenta y juzgamiento.",
+      "categoria": "Fitness",
+      "tags": ["women", "fitness", "acrobatic", "coreografía", "rondas", "vestimenta"],
+      "file": "reglamentos/13-Manual-de-FITNESS-COREOGRAFICO-FEMENINO-WOMENS-FITNESS.pdf",
+      "updated": "2026-01-01",
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Incluye rutina coreográfica y comparación.", "Criterios físicos y de performance.", "Vestimenta específica por ronda."] }
+      ]
+    },
+    {
+      "id": "mens-fitness",
+      "titulo": "Manual de Fitness Coreográfico Masculino (Men’s Fitness)",
+      "descripcion": "Reglas de Men’s Fitness: divisiones, rondas, vestimenta y criterios.",
+      "categoria": "Fitness",
+      "tags": ["men", "fitness", "coreografía", "junior", "senior", "vestimenta"],
+      "file": "reglamentos/14-Manual-de-FITNESS-COREOGRAFICO-MASCULINO-MENS-FITNESS.pdf",
+      "updated": "2026-01-01",
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Divisiones por edad (ver manual).", "Rutina coreográfica + comparación.", "Vestimenta según fase de competencia."] }
+      ]
+    },
+    {
+      "id": "mens-fit-model",
+      "titulo": "Manual de Fit Model Masculino",
+      "descripcion": "Fit Model Masculino: divisiones, presentación y criterios de evaluación.",
+      "categoria": "Model",
+      "tags": ["fit model", "masculino", "altura", "presentación", "estética"],
+      "file": "reglamentos/15-Manual-de-FIT-MODEL-MASCULINO.pdf",
+      "updated": "2026-01-01",
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Divisiones por altura (ver reglamento).", "Evaluación estética/deportiva y presencia.", "Vestimenta y rondas según manual."] }
+      ]
+    },
+    {
+      "id": "fit-pairs",
+      "titulo": "Manual de Fit Pairs (Parejas Fitness)",
+      "descripcion": "Parejas Fitness: conformación, rondas, presentación y criterios de juzgamiento.",
+      "categoria": "Parejas",
+      "tags": ["fit pairs", "parejas", "bikini", "men’s physique", "evaluación conjunta"],
+      "file": "reglamentos/16-Manual-de-FIT-PAIRS-PAREJAS-FITNESS.pdf",
+      "updated": "2026-01-01",
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Parejas: conformación según reglamento.", "Evaluación conjunta (armonía/presentación).", "Formato de comparación según manual."] }
+      ]
+    },
+    {
+      "id": "mens-wheelchair",
+      "titulo": "Manual de Men’s Wheelchair",
+      "descripcion": "Categoría adaptada en silla de ruedas: rondas y poses con excepciones.",
+      "categoria": "Adaptado",
+      "tags": ["wheelchair", "adaptado", "poses", "rondas", "fisicoculturismo"],
+      "file": "reglamentos/17-Manual-de-MENS-WHEELCHAIR.pdf",
+      "updated": "2026-01-01",
+      "sections": [
+        { "title": "Claves rápidas", "bullets": ["Categoría unificada en silla de ruedas.", "Rondas similares a fisicoculturismo.", "Excepciones de poses según reglamento."] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "title": "Resultados",
+  "subtitle": "Buscá por evento y descargá el archivo (PDF o Excel).",
+  "items": [
+    {
+      "id": "res-1",
+      "anio": "2026",
+      "fecha": "2026-03-21",
+      "titulo": "Resultados Generales",
+      "evento": "Torneo Provincial",
+      "sede": "Capital",
+      "modalidad": "MTB",
+      "categoria": "General",
+      "tipo": "pdf",
+      "file": "shared/resultados/torneo-provincial-2026.pdf",
+      "updated": "2026-03-22",
+      "size": "1.2 MB"
+    },
+    {
+      "id": "res-2",
+      "anio": "2026",
+      "fecha": "2026-03-21",
+      "titulo": "Resultados por Categoría (Excel)",
+      "evento": "Torneo Provincial",
+      "sede": "Capital",
+      "modalidad": "MTB",
+      "categoria": "Categorías",
+      "tipo": "excel",
+      "file": "shared/resultados/torneo-provincial-2026.xlsx",
+      "updated": "2026-03-22",
+      "size": "380 KB"
+    }
+  ]
+}

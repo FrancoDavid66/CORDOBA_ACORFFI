@@ -1,0 +1,43 @@
+{
+  "hero": {
+    "badge": "Federación Provincial",
+    "headline": "Motociclismo federado, ordenado y seguro",
+    "lead": "Calendario oficial, reglamentos claros, modalidades y novedades. Toda la información en un solo lugar.",
+    "image": "/feds/shared/home/image1.jpg",
+    "ctaPrimary": { "label": "Ver Calendario", "to": "calendario" },
+    "ctaSecondary": { "label": "Ver Reglamentos", "to": "reglamentos" }
+  },
+  "highlights": [
+    {
+      "id": "cal",
+      "title": "Calendario",
+      "body": "Fechas, sedes, inscripciones y agenda mensual.",
+      "image": "/feds/shared/home/image2.jpg",
+      "to": "calendario"
+    },
+    {
+      "id": "mods",
+      "title": "Modalidades",
+      "body": "Guías rápidas por categoría y cómo participar.",
+      "image": "/feds/shared/home/image3.jpg",
+      "to": "modalidades"
+    },
+    {
+      "id": "regs",
+      "title": "Reglamentos",
+      "body": "PDFs, anexos y visualización directa.",
+      "image": "/feds/shared/home/image1.jpg",
+      "to": "reglamentos"
+    }
+  ],
+  "galleryPreview": {
+    "title": "Galería",
+    "subtitle": "Momentos destacados",
+    "items": [
+      { "src": "/feds/shared/home/image1.jpg", "alt": "Galería 1" },
+      { "src": "/feds/shared/home/image2.jpg", "alt": "Galería 2" },
+      { "src": "/feds/shared/home/image3.jpg", "alt": "Galería 3" }
+    ],
+    "to": "galeria"
+  }
+}

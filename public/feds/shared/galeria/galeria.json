@@ -1,0 +1,26 @@
+{
+  "title": "Galería",
+  "subtitle": "Imágenes demo (reemplazables por fotos reales de cada federación).",
+  "items": [
+    {
+      "id": "g1",
+      "src": "/feds/shared/galeria/image1.jpg",
+      "alt": "Galería 1"
+    },
+    {
+      "id": "g2",
+      "src": "/feds/shared/galeria/image2.jpg",
+      "alt": "Galería 2"
+    },
+    {
+      "id": "g3",
+      "src": "/feds/shared/galeria/image3.jpg",
+      "alt": "Galería 3"
+    },
+    {
+      "id": "g4",
+      "src": "/feds/shared/galeria/image4.jpg",
+      "alt": "Galería 4"
+    }
+  ]
+}
